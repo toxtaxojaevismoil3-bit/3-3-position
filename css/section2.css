@@ -1,0 +1,71 @@
+.section-body-in{
+    background-color: var(--sumbil);
+    padding: 60px;
+}
+.informatsiya{
+    border: 2px solid var(--dumbil);
+    width: 602px;
+    height: 75px;
+    border-radius: 30px;
+    text-align: center;
+    color: var(--sumbil);
+    background-color: var(--dumbil);
+    margin: 0 auto;
+    padding: 2px 174px;
+    font-size: 50px;
+}
+
+.section-boxchala{
+    width: 368px;
+    height: 332px;
+    box-shadow: 0px 4px 7.4px 0px var(--dumbil);
+    background-color: var(--mosov);
+
+}
+.section-secend{
+    width: 336px;
+    height: 106px;
+    opacity: 1;
+
+    display: flex; 
+    align-items: end;
+    justify-content: end;
+    margin: 35px auto ;
+}
+.section-rasmcha{
+    width: 312px;
+    height: 170px;
+    opacity: 1;
+    text-align: center;
+    margin: 15px 20px;
+}
+.kottaka{
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-around;
+    gap: 88px;
+    align-items:center ;
+}
+h3{
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    padding: 50px 118px;
+}
+p{
+    padding: 20px 20px;
+    font-family: Inter;
+    font-size: 20px;
+    width: 265px;
+    height: 96px;
+    font-style: Bold;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    margin: 0 auto;
+    color: var(--dumbil);
+
+}

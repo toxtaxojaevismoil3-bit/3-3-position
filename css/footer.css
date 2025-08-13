@@ -1,0 +1,42 @@
+.navbahor-yolingda-kutaman{
+    background-color: var(--sumbil);
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header-listchaxon{
+    display: flex;
+    justify-content: space-evenly;
+    margin-right: 50px;
+    align-items: center;
+    gap: 100px;
+    font-size: 24px;
+    color: var(--dumbil);
+    text-shadow: 5px 5px 5px 5px var(--dumbil);
+}
+.header-imgbek{
+    margin-left: 50px;
+    display: flex;
+}
+.header-linkcha{
+    color: var(--dumbil);
+    text-shadow: 5px 5px 5px 5px var(--dumbil);
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    transition: 300ms all ease;
+
+    &:hover{
+        color: var(--dovdir);
+        transition: 300ms all ease;
+    }
+
+}
+.displey{
+    display: flex;
+    gap: 520px;
+}

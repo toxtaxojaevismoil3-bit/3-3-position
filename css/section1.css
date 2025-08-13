@@ -1,0 +1,90 @@
+
+.section-body{
+    background-image: url(../img/Rectangle\ 2.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0 auto;
+    padding: 37px;  
+}
+h1{
+    border: 2px solid var(--dumbil);
+    width: 602px;
+    height: 75px;
+    border-radius: 30px;
+    text-align: center;
+    color: var(--sumbil);
+    background-color: var(--dumbil);
+    margin: 0 auto;
+    padding: 2px 174px;
+    font-size: 50px;
+}
+
+.boxcha{
+    font-family: 'Inter';
+    margin-top: 100px;
+    border: 2px solid var(--merov) ;
+    background-color: var(--merov);
+    width: 237px;
+    font-size: 20px;
+    line-height: 100%;
+    font-style: bold;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    padding: 30px;
+    height: 209px;
+    color: var(--dovdir);
+    box-shadow: 0px 4px 7.4px 0px var(--dumbil);
+
+}
+.section-ota{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.section-otacha{
+    position: relative;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 200px;
+}
+.section-orta{
+    position: absolute;
+    padding:90px ;
+    text-align: center;
+    font-size: 30px;
+    width: 411px;
+    height: 209px;
+    opacity: 1;
+    border-radius: 100px;
+    background-color: var(--dovdir);
+    color: var(--dumbil);
+    box-shadow: 0px 18px 26.5px 0px var(--jaska);
+
+}
+.section-chap{
+    font-size: 30px;
+    padding: 80px 20px;
+    text-align: center;
+    background-color: var(--dovdir);
+    color: var(--dumbil);
+    width: 237px;
+    height: 209px;
+    opacity: 1;
+    box-shadow: 0px 18px 26.5px 0px var(--jaska);
+
+}
+.section-ong{
+    font-size: 30px;
+    padding: 80px 20px;
+    text-align: center;
+    background-color: var(--dovdir);
+    color: var(--dumbil);
+    width: 237px;
+    height: 209px;
+    opacity: 1;
+    box-shadow: 0px 18px 26.5px 0px var();
+
+}
